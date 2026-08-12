@@ -1,6 +1,6 @@
 💼 Processing and Cleaning of Unstructured Sources (PDFs) | ETL
 
-Extraction and transformation of data obtained from PDF documents into a structured tabular format. This includes text normalization, noise removal (headers, footers), data type correction, and strict schema validation to ensure analytical integrity prior to the modeling phase.
+Extraction and transformation of data obtained from PDF documents into a structured tabular format. This includes text normalization, noise removal (headers, footers), data type correction, and strict schema validation to ensure analytical integrity prior to the modeling phase. A dynamic ETL workflow was implemented to enable data updates. The process automates the ingestion of new PDF files, ensuring that the final dataset remains up-to-date by automatically processing any new sources detected in the workflow.
 
 _____________________
 🚀 Project Highlights
